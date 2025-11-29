@@ -1,0 +1,99 @@
+.navbar {
+    background-color: #111;
+    height: 50px;
+
+    .navbarContainer {
+        padding: 12px 30px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            justify-content: center;
+
+            .item {
+                display: flex;
+                align-items: center;
+                color: #777;
+                cursor: pointer;
+                transition: 0.5s ease;
+
+                &:hover {
+                    color: white;
+                }
+
+                span {
+                    font-size: 14px;
+                    font-weight: 500;
+                }
+            }
+        }
+
+        .right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            justify-content: center;
+
+            .item {
+                display: flex;
+                align-items: center;
+                color: #777;
+                cursor: pointer;
+                transition: 0.5s ease;
+
+                &:hover {
+                    color: white;
+                }
+
+                span {
+                    font-size: 14px;
+                    font-weight: 500;
+                }
+            }
+            .icons {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                color: #777;
+                cursor: pointer;
+                transition: 0.5s ease;
+
+                    &:hover {
+                        color: white;
+                    }
+                }
+            }
+            .dropDownMenu{
+                position: absolute;
+                align-items: center;
+                justify-content: center;
+                display: flex;
+                flex-direction: column;
+                margin: 0;
+                padding:0;
+                top:37px;
+                list-style: none;
+                color: #777;
+                background-color: whitesmoke;
+
+                li{
+                    padding: 5px 30px;
+                    transition: 0.5s ease;
+                    cursor: pointer;
+        
+                    a{
+                        font-weight: 500;
+
+                    }
+                    &:hover{
+                        background-color: #111;
+                        color: red;
+                }
+                }
+            }
+        }
+    }

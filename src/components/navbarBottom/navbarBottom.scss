@@ -1,0 +1,240 @@
+.navbarBottom {
+    background-color: #008000, ;
+    height: 60px;
+
+    .navbarBottomContainer {
+        display: flex;
+        align-items: center;
+        padding: 20px 30px;
+        color: white;
+        justify-content: space-between;
+
+        .item {
+            position: relative;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+    }
+
+    .dropdownMenu {
+        position: absolute;
+        top: 40px;
+        width: 160px;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        background-color: white;
+        color: #666;
+        border-bottom: 2px solid #008000;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        z-index: 1;
+
+        span {
+            display: flex;
+            align-items: center;
+            padding-bottom: 18px;
+            font-size: 16px;
+        }
+
+        a:hover {
+            color: #008000;
+        }
+    }
+
+    .dropDownMenu2 {
+        position: absolute;
+        background-color: white;
+        top: 40px;
+        left: -95px;
+        width: 1145px;
+        height: 300px;
+        padding: 20px;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        border-bottom: 2px solid #008000;
+        z-index: 1;
+
+        .dropDownMenu2Wrapper {
+            display: flex;
+
+
+            .left {
+                flex: 1.9;
+                display: flex;
+                flex-direction: column;
+
+                .item {
+                    display: flex;
+                    align-items: center;
+                    color: #666;
+                    padding-bottom: 20px;
+                    transition: 0.5s;
+
+                    a:hover {
+                        color: #008000;
+                    }
+                }
+            }
+
+            .right {
+                flex: 10;
+                display: flex;
+                align-items: center;
+                flex-direction: column;
+
+                .rightTop {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-around;
+                    gap: 15px;
+
+                    .item {
+                        display: flex;
+                        flex-direction: column;
+                        width: 220px;
+                        color: #666;
+
+                        img {
+                            position: relative;
+                            width: 100%;
+                            object-fit: cover;
+                        }
+
+                        .cat {
+                            position: absolute;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            left: 15px;
+                            top: 10px;
+                            background-color: #474747;
+                            color: white;
+                            cursor: pointer;
+
+                            &:hover {
+                                background-color: #008000;
+                                color: white;
+                            }
+                        }
+
+                        .icon {
+                            position: absolute;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            right: 15px;
+                            top: 10px;
+                            padding: 4px;
+                            background-color: #008000;
+                            color: white;
+                            cursor: pointer;
+
+                            &:hover {
+                                background-color: #222;
+                            }
+                        }
+
+                        .title {
+                            color: #333;
+                            transition: 0.5s;
+                            font-weight: bold;
+
+                            &:hover {
+                                color: #008000;
+                            }
+                        }
+                    }
+
+                }
+
+                .rightBottom {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    color: #222;
+                    padding-top: 50px;
+                    gap: 5px;
+                    cursor: pointer;
+                    transition: 0.5s;
+
+                    .prev:hover {
+                        color: #008000;
+                    }
+                    .all:hover{
+                        color: #008000;
+                    }
+                    .next:hover{
+                        color: #008000;
+                    }
+                }
+            }
+        }
+    }
+    .dropDownMenu3{
+        position: absolute;
+        background-color: white;
+        top: 40px;
+        right: -140px;
+        width: 1145px;
+        height: 310px;
+        padding: 20px;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        border-bottom: 2px solid #008000;
+        z-index: 1;
+
+        .dropDownMenu3Wrapper {
+            display: flex;
+            padding-left: 20px;
+           
+
+            .col {
+                width: 300px;
+                display: flex;
+                flex-direction: column;
+                
+
+                .item {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    margin-bottom: 30px; 
+
+                    a{
+                        text-decoration: none;
+                        margin: 10px 0px 10px 0px;
+                        font-weight: 500;
+                        color: #666;
+                        transition: 0.5s; 
+
+                        &:hover{
+                            color: #008000;
+                        }
+                    }
+                    .title{
+                        color:#222;
+                        font-size: 16px;
+                        font-weight: 700;
+                    }
+                    
+                    .list{
+                        list-style: none;
+                        padding: 0;
+                        margin: 0 ;
+
+                        li{
+                            padding: 5px 0;
+                        }
+                    }
+
+
+                    
+                }
+            }
+        }
+    }
+} 
+.navbarBottom fixed{
+    top: 0;
+    position: sticky;
+    z-index: 99999;
+}

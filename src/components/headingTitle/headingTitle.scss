@@ -1,0 +1,31 @@
+.headingTitle{
+    border-top: 2px solid #008000;
+    .heading{
+        display: flex;
+        align-items: center;
+        padding: 15px 0px;
+        justify-content: space-between;
+
+        .title{
+            font-size: 18px;
+            font-weight: 700;
+            color: green;
+            text-transform: uppercase;
+        }
+
+        .icon{
+            display: flex;
+            align-items: center;
+            color: #777  ;
+            gap: 2px;
+            cursor: pointer;
+
+            .right:hover{
+                color: #008000;
+            }
+            .left:hover{
+                color: #008000;
+            }
+        }
+    }
+}
